@@ -1,0 +1,1 @@
+export default { content:["./index.html","./src/**/*.{js,jsx}"], theme:{extend:{boxShadow:{glow:"0 0 42px rgba(250,204,21,.22)"}}}, plugins:[] }
